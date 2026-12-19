@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fairfield Hindu Temple | Opening January 2027</title>
+<meta property="og:title" content="Fairfield Hindu Temple">
+<meta property="og:description" content="A new Hindu temple at 146 Acadia St, Fairfield, opening January 2027. Help us complete it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fairfieldhindutemple.github.io/">
+<meta name="description" content="Fairfield Hindu Temple at 146 Acadia St, Fairfield. Under construction and opening January 2027. Help us complete our community temple.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --saffron:#E8731A; --saffron-dark:#C25A0C; --maroon:#7A1E1E; --maroon-deep:#561313;
+    --gold:#D4A437; --cream:#FFF8EE; --sand:#F6E9D4; --ink:#2B1A12; --muted:#6B5446;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+  h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.15;color:var(--maroon)}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,248,238,.95);backdrop-filter:blur(6px);border-bottom:1px solid #EBD9BE}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.35rem;color:var(--maroon);text-decoration:none}
+  .brand .om{font-size:1.7rem;color:var(--saffron)}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav ul a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--muted)}
+  nav ul a:hover{color:var(--saffron-dark)}
+  .nav-donate{background:var(--saffron);color:#fff!important;padding:8px 18px;border-radius:999px}
+  .nav-donate:hover{background:var(--saffron-dark)}
+  @media(max-width:760px){nav ul li:not(:last-child){display:none}}
+
+  /* Hero */
+  .hero{position:relative;overflow:hidden;color:#fff;text-align:center;padding:110px 0 120px;
+    background:radial-gradient(circle at 50% 120%,#F39A3D 0%,var(--saffron-dark) 35%,var(--maroon) 70%,var(--maroon-deep) 100%)}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.12;
+    background-image:radial-gradient(circle,#fff 1.2px,transparent 1.5px);background-size:26px 26px}
+  .hero .mandala{position:absolute;left:50%;top:50%;width:760px;height:760px;transform:translate(-50%,-50%);opacity:.12}
+  .hero .inner{position:relative}
+  .hero .om-big{font-size:4rem;color:var(--gold);line-height:1}
+  .badge{display:inline-block;margin:18px 0 14px;padding:6px 16px;border:1px solid rgba(255,255,255,.5);border-radius:999px;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+  .hero h1{color:#fff;font-size:clamp(2.6rem,6vw,4.4rem);font-weight:700}
+  .hero p.lead{max-width:640px;margin:16px auto 0;font-size:1.15rem;opacity:.95}
+  .hero .addr{margin-top:14px;font-size:1rem;opacity:.9}
+  .btns{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:600;text-decoration:none;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--maroon-deep)}
+  .btn-gold:hover{background:#E8BA4C;transform:translateY(-2px)}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+  /* Sections */
+  section{padding:90px 0}
+  .eyebrow{color:var(--saffron-dark);font-weight:600;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+  .title{font-size:clamp(2rem,4vw,2.8rem);margin:8px 0 14px}
+  .sub{color:var(--muted);max-width:680px}
+  .center{text-align:center}.center .sub{margin:0 auto}
+  .divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:14px 0 0}
+  .divider::before,.divider::after{content:"";width:60px;height:1px;background:var(--gold)}
+
+  /* Countdown strip */
+  .strip{background:var(--sand);padding:34px 0;border-bottom:1px solid #EBD9BE}
+  .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;gap:24px;text-align:center}
+  .strip .num{font-family:"Cormorant Garamond",serif;font-size:2.4rem;font-weight:700;color:var(--maroon)}
+  .strip .lbl{font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .about-card{background:linear-gradient(160deg,var(--maroon),var(--maroon-deep));color:#F8E7CF;border-radius:22px;padding:38px;position:relative;overflow:hidden}
+  .about-card h3{color:var(--gold);font-size:1.7rem;margin-bottom:10px}
+  .about-card .shloka{font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-style:italic;margin-top:18px;color:#fff}
+  @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+  /* Deities */
+  .deities{background:#fff}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:46px}
+  .card{background:var(--cream);border:1px solid #EFDFC6;border-radius:20px;padding:34px 28px;text-align:center;transition:.25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(122,30,30,.10)}
+  .icon{width:78px;height:78px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;
+    background:radial-gradient(circle,#FCE3C4,#F6C489);font-size:2.1rem}
+  .card h3{font-size:1.6rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.97rem}
+  @media(max-width:860px){.cards{grid-template-columns:1fr}}
+
+  /* Facilities */
+  .fac{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:46px}
+  .fac .item{display:flex;gap:20px;background:#fff;border-radius:18px;padding:28px;border:1px solid #EFDFC6}
+  .fac .item .icon{margin:0;flex:0 0 64px;width:64px;height:64px;font-size:1.7rem}
+  .fac h3{font-size:1.45rem;margin-bottom:4px}
+  .fac p{color:var(--muted);font-size:.96rem}
+  @media(max-width:760px){.fac{grid-template-columns:1fr}}
+
+  /* Progress */
+  .progress{background:var(--sand)}
+  .timeline{max-width:720px;margin:46px auto 0;position:relative;padding-left:34px}
+  .timeline::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:2px;background:#E2C9A3}
+  .step{position:relative;margin-bottom:28px}
+  .step::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #E2C9A3}
+  .step.done::before{background:var(--saffron);border-color:var(--saffron)}
+  .step.now::before{background:var(--gold);border-color:var(--saffron);box-shadow:0 0 0 6px rgba(232,115,26,.18)}
+  .step h4{font-size:1.05rem;color:var(--maroon)}
+  .step p{color:var(--muted);font-size:.95rem}
+
+  /* Donate */
+  .donate{background:linear-gradient(160deg,var(--maroon) 0%,var(--maroon-deep) 100%);color:#F8E7CF}
+  .donate .title{color:#fff}.donate .sub{color:#EBD2B4}.donate .eyebrow{color:var(--gold)}
+  .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
+  .tier{background:rgba(255,255,255,.06);border:1px solid rgba(212,164,55,.35);border-radius:18px;padding:26px 20px;text-align:center}
+  .tier h4{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:var(--gold);margin-bottom:6px}
+  .tier p{font-size:.92rem;color:#EBD2B4}
+  @media(max-width:860px){.tiers{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:480px){.tiers{grid-template-columns:1fr}}
+  .donate-box{margin:40px auto 0;max-width:640px;background:var(--cream);color:var(--ink);border-radius:22px;padding:36px;text-align:center}
+  .donate-box h3{font-size:1.8rem;margin-bottom:8px}
+  .donate-box p{color:var(--muted)}
+  .pending{display:inline-block;margin-top:18px;padding:10px 20px;border-radius:999px;background:var(--sand);color:var(--maroon);font-weight:600;font-size:.95rem}
+
+  /* Visit */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch;margin-top:40px}
+  .info{background:#fff;border:1px solid #EFDFC6;border-radius:20px;padding:34px}
+  .info dt{font-weight:600;color:var(--maroon);margin-top:16px}
+  .info dt:first-child{margin-top:0}
+  .info dd{color:var(--muted)}
+  .map{border-radius:20px;overflow:hidden;border:1px solid #EFDFC6;min-height:320px}
+  .map iframe{width:100%;height:100%;min-height:320px;border:0}
+  @media(max-width:860px){.visit-grid{grid-template-columns:1fr}}
+
+  footer{background:var(--maroon-deep);color:#D9BFA0;text-align:center;padding:40px 0;font-size:.92rem}
+  footer .om{font-size:2rem;color:var(--gold)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="om">ॐ</span> Fairfield Hindu Temple</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#deities">Deities</a></li>
+      <li><a href="#facilities">Facilities</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a class="nav-donate" href="#donate">Donate</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="mandala" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width=".6" aria-hidden="true">
+    <circle cx="100" cy="100" r="95"/><circle cx="100" cy="100" r="75"/><circle cx="100" cy="100" r="55"/><circle cx="100" cy="100" r="30"/>
+    <g id="p"><ellipse cx="100" cy="45" rx="10" ry="25"/><ellipse cx="100" cy="20" rx="6" ry="14"/></g>
+    <use href="#p" transform="rotate(30 100 100)"/><use href="#p" transform="rotate(60 100 100)"/><use href="#p" transform="rotate(90 100 100)"/>
+    <use href="#p" transform="rotate(120 100 100)"/><use href="#p" transform="rotate(150 100 100)"/><use href="#p" transform="rotate(180 100 100)"/>
+    <use href="#p" transform="rotate(210 100 100)"/><use href="#p" transform="rotate(240 100 100)"/><use href="#p" transform="rotate(270 100 100)"/>
+    <use href="#p" transform="rotate(300 100 100)"/><use href="#p" transform="rotate(330 100 100)"/>
+  </svg>
+  <div class="inner wrap">
+    <div class="om-big">ॐ</div>
+    <span class="badge">Under construction · Opening January 2027</span>
+    <h1>Fairfield Hindu Temple</h1>
+    <p class="lead">A new home for prayer, festivals, seva and community. Together, we are building a sacred place for our families and for generations to come.</p>
+    <p class="addr">📍 146 Acadia St, Fairfield</p>
+    <div class="btns">
+      <a class="btn btn-gold" href="#donate">Help complete the temple</a>
+      <a class="btn btn-ghost" href="#about">Learn more</a>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div><div class="num">Jan 2027</div><div class="lbl">Planned opening</div></div>
+    <div><div class="num">3</div><div class="lbl">Sacred shrines</div></div>
+    <div><div class="num">Langar</div><div class="lbl">Community kitchen</div></div>
+    <div><div class="num">Parking</div><div class="lbl">Available on site</div></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <span class="eyebrow">About the temple</span>
+      <h2 class="title">A sacred space, built by our community</h2>
+      <p class="sub">The Fairfield Hindu Temple is a community-driven project at 146 Acadia St, Fairfield. Construction is well underway, and with the blessings of the divine and the support of devotees like you, we hope to open our doors in <strong>January 2027</strong>.</p>
+      <p class="sub" style="margin-top:14px">Once complete, the temple will be a place for daily darshan and puja, festival celebrations, bhajan and kirtan, and langar served to everyone who walks through our doors.</p>
+    </div>
+    <div class="about-card">
+      <h3>Our vision</h3>
+      <p>A welcoming mandir where every devotee, young and old, can come together in faith, service and celebration, and where no one leaves hungry.</p>
+      <p class="shloka">“Sarve bhavantu sukhinah”<br><span style="font-size:1rem;font-style:normal;color:#EBD2B4">May all beings be happy.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="deities" id="deities">
+  <div class="wrap center">
+    <span class="eyebrow">Murtis &amp; shrines</span>
+    <h2 class="title">Divine presence in our temple</h2>
+    <p class="sub">The temple will be blessed with the following murtis, installed with traditional prana pratishtha.</p>
+    <div class="divider">✦</div>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🪷</div>
+        <h3>Mata Rani</h3>
+        <p>The Divine Mother, Sherawali Maa Durga, protector and giver of strength, who blesses her devotees with courage and compassion.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔱</div>
+        <h3>Shiv Parivaar</h3>
+        <p>Lord Shiva with Mata Parvati, Lord Ganesh and Lord Kartikeya, the divine family that blesses every home with harmony.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🪐</div>
+        <h3>Navgraha</h3>
+        <p>The nine celestial deities, Surya, Chandra, Mangal, Budh, Guru, Shukra, Shani, Rahu and Ketu, worshipped for peace and well-being.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="facilities">
+  <div class="wrap center">
+    <span class="eyebrow">Facilities</span>
+    <h2 class="title">Built for seva and convenience</h2>
+    <div class="fac" style="text-align:left">
+      <div class="item">
+        <div class="icon">🍲</div>
+        <div><h3>Langar kitchen</h3><p>A full community kitchen where free vegetarian langar will be prepared and served to all, in the spirit of seva and equality.</p></div>
+      </div>
+      <div class="item">
+        <div class="icon">🅿️</div>
+        <div><h3>Parking available</h3><p>On-site parking for devotees and visitors, so families can visit for darshan and festivals with ease.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="progress" id="progress">
+  <div class="wrap center">
+    <span class="eyebrow">Construction progress</span>
+    <h2 class="title">The journey so far</h2>
+    <p class="sub">Every contribution brings us one step closer to the opening day.</p>
+    <div class="timeline" style="text-align:left">
+      <div class="step done"><h4>Vision &amp; planning</h4><p>The community came together to plan a temple at 146 Acadia St.</p></div>
+      <div class="step now"><h4>Construction underway</h4><p>The temple building is being built now. Your support is needed to finish it.</p></div>
+      <div class="step"><h4>Murti sthapana &amp; interiors</h4><p>Shrines for Mata Rani, Shiv Parivaar and Navgraha, plus the langar kitchen.</p></div>
+      <div class="step"><h4>Grand opening, January 2027</h4><p>Pran pratishtha and opening celebrations. Date to be announced.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="donate" id="donate">
+  <div class="wrap center">
+    <span class="eyebrow">Donate</span>
+    <h2 class="title">Help us complete the temple</h2>
+    <p class="sub">The building is rising, but we still need the community's support to finish construction, install the murtis and equip the langar kitchen. Every gift, large or small, is a blessing.</p>
+    <div class="tiers">
+      <div class="tier"><h4>Construction</h4><p>Help finish the walls, roof and sanctum of the mandir.</p></div>
+      <div class="tier"><h4>Murti seva</h4><p>Contribute toward the murtis and their sacred installation.</p></div>
+      <div class="tier"><h4>Langar kitchen</h4><p>Equip the kitchen that will feed every visitor.</p></div>
+      <div class="tier"><h4>General fund</h4><p>Support wherever the need is greatest.</p></div>
+    </div>
+    <div class="donate-box">
+      <h3>How to donate</h3>
+      <p>Donation details will be shared here very soon. Please stay tuned with the temple organizers for the latest updates.</p>
+      <span class="pending">🙏 Donation details coming soon</span>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Visit &amp; stay connected</span>
+      <h2 class="title">Find us</h2>
+    </div>
+    <div class="visit-grid">
+      <dl class="info">
+        <dt>Address</dt><dd>146 Acadia St, Fairfield</dd>
+        <dt>Status</dt><dd>Under construction. Opening planned for January 2027.</dd>
+        <dt>Parking</dt><dd>Parking available on site.</dd>
+        <dt>Stay tuned</dt><dd>Stay in touch with the temple organizers for opening dates, events and volunteer opportunities.</dd>
+      </dl>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&query=146+Acadia+St+Fairfield" target="_blank" rel="noopener" style="display:grid;place-items:center;text-align:center;text-decoration:none;background:radial-gradient(circle,#FCE3C4,#F6C489);padding:30px">
+        <div><div style="font-size:3rem">📍</div><h3 style="font-size:1.7rem">146 Acadia St, Fairfield</h3><p style="color:var(--maroon);font-weight:600;margin-top:8px">Open in Google Maps →</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="om">ॐ</div>
+  <p>Fairfield Hindu Temple · 146 Acadia St, Fairfield</p>
+  <p style="margin-top:6px;opacity:.75">Jai Mata Di · Om Namah Shivaya</p>
+</footer>
+
+</body>
+</html>
